@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nexus Offline-First Hub",
+  "description": "A high-performance offline-first application designed for remote areas, featuring P2P discovery simulation, local encrypted storage, and smart cloud sync.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
